@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">assess03_Pacquingfimi</string>
+    <string-array name="sex_options">
+        <item>Male</item>
+        <item>Female</item>
+    </string-array>
+</resources>
